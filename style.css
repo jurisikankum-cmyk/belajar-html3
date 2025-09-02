@@ -1,0 +1,36 @@
+
+.hero {
+    padding:80px;
+    text-align:center;
+    /*background-color: rgb(193, 112, 201);*/
+    background-image: url(https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExMzRlcjBiNDg4bnB4dTBtZGNxOHIyeG02aG51bDE4Z2EyeWNpMzUydiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/hnbLMrHbR1jb1TN6aF/giphy.gif);
+    background-size:cover;
+    background-position: center;
+    color: rgb(239, 239, 240);
+    background-color: black;
+}
+.navbar {
+    position: relative; 
+    /* Untuk posisi tombol close */
+    overflow: hidden;
+    background-color: #333;
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: flex-end;
+    /* Link rata kanan */
+    gap: 10px;
+    /* Jarak antar link */
+}
+/*link  di nvbar*/
+.navbar a{
+    display:block;
+    color: white;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+    transition: background 0.2, color 0.2s;
+}
+h1 {
+  text-shadow: 4px 4px 7px rgb(134, 215, 250);
+}
